@@ -34,6 +34,10 @@ class PruebasTest {
         Proceso[] ps = new Proceso[12]; ps[0] = p("V", 0, 1, "Verde"); for (int i = 1; i < 12; i++) ps[i] = p("R" + i, 0, 1, "Rojo");
         Proceso[] r = Planificador.ejecutar(0, ps, 3, true, false); for (Proceso x : r) assertTrue(x.fin > 0); assertEquals(12, r.length);
     }
+    @Test void antiStarvationCasoDelDocumentoVerdeFrenteARojosQueLlegan() {
+        Proceso[] ps = new Proceso[13]; ps[0] = p("V", 0, 1, "Verde"); for (int i = 1; i <= 12; i++) ps[i] = p("R" + i, i - 1, 1, "Rojo");
+        Proceso[] r = Planificador.ejecutar(0, ps, 3, true, false); assertEquals(7, r[0].inicio); assertEquals(7, r[0].espera); for (Proceso x : r) assertTrue(x.fin > 0);
+    }
     @Test void todosLosAlgoritmosAtiendenATodosSinTraslapes() {
         Proceso[] ps = {p("A", 2, 3, "Amarillo"), p("B", 4, 1, "Rojo"), p("C", 0, 3, "Verde"), p("D", 1, 4, "Verde"), p("E", 3, 2, "Amarillo")};
         for (int i = 0; i < Planificador.NOMBRES.length; i++) {
