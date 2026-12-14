@@ -1,0 +1,17 @@
+e27b12a | Moreno Hernandez Diego Alberto | 2026-12-13 | Agrego enlace del video de demostracion
+94cc482 | Moreno Hernandez Diego Alberto | 2026-12-13 | Agrego Declaración de originalidad y autoría
+5090715 | Moreno Hernandez Diego Alberto | 2026-12-13 | Agrego Evaluación y selección de herramientas
+04c0661 | Moreno Hernandez Diego Alberto | 2026-12-13 | Agrego Manual tecnico
+a819027 | Moreno Hernandez Diego Alberto | 2026-12-13 | Agrego Manual de usuario
+160c45d | Moreno Hernandez Diego Alberto | 2026-12-13 | Agrego Diagrama de la llamada al sistema
+4cf33a2 | Moreno Hernandez Diego Alberto | 2026-12-13 | Agrego Documento de diseño del algoritmo
+3f5cf93 | al0le29 | 2026-12-13 | Prueba del caso anti-starvation del documento
+11f9e68 | al0le29 | 2026-12-13 | Ejecutable Planificacion.jar
+8491ce1 | al0le29 | 2026-12-13 | Pruebas JUnit
+3b0dfaf | al0le29 | 2026-12-13 | Interfaz y monitor en vivo
+98cd683 | al0le29 | 2026-12-13 | Seguridad: matriz de acceso y bitacora cifrada
+c0e0c59 | al0le29 | 2026-12-13 | Metricas y comparativa
+cd00c16 | al0le29 | 2026-12-13 | Motor con hebras y sysPlanifica
+9aa7621 | al0le29 | 2026-12-13 | Planificador: reglas del Triaje y algoritmos de comparacion
+978fa6e | al0le29 | 2026-12-13 | Modelo: clase Proceso
+8ca2120 | al0le29 | 2026-12-13 | Estructura del proyecto NetBeans
